@@ -18,6 +18,7 @@ var myRowBox = $a.t.rowBox.render(el, paramObject);
 * buttons : (array) Header의 toolbar에 생성할 버튼 목록
       * 기본값 : [],
       * `[{ name : $a.getMsg("lbl.add"),id   : 'btn-comp-add',}]`
+      * [button](https://github.com/zerowater94/art/wiki/template(widget)--%5B-button-%5D) 템플릿 참조
 
 ### [ return ]
 * elBoxBody : Body Element
@@ -26,7 +27,7 @@ var myRowBox = $a.t.rowBox.render(el, paramObject);
     - `myRowBox.elBoxBtn.find("myFirstBtn").addClass("btn-danger");`
 * addButton(buttonObj) : toolbar에 버튼을 추가 한다.
     - `myRowBox.addButton({name:"addBtn",btnCls:"btn-xs" ...});`
-    - button 템플릿 위젯 참조
+    - [button](https://github.com/zerowater94/art/wiki/template(widget)--%5B-button-%5D) 템플릿 위젯 참조
 * changeTitle(title) : rowBox Header의 제목을 바꾼다.
     - `myRowBox.changeTitle("new title");`
    

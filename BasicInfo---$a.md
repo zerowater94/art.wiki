@@ -13,7 +13,7 @@ _Front End 에서 활용하는 웹 resource 관리 ( $a )_
   - $a.e
 * Template
   - 화면 생성 template 
-  - [$a.t](https://github.com/zerowater94/art/wiki/template---widget)
+  - [$a.t](https://github.com/zerowater94/art/wiki/template(-widget-%ED%8F%AC%ED%95%A8-))
 * Validation
   - 화면 Input field validation 체크
   - $a.v

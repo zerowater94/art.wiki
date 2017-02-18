@@ -7,12 +7,11 @@ var myRowBox = $a.t.rowBox.render(el, paramObject);
 ### [ return }
 * elBoxBody : Body Element
     - `myRowBox.elBoxBody.append("added Contents.");`
-* **elBoxBtn  **: toolbar 의 생성된 버튼 Group
+* elBoxBtn : toolbar 의 생성된 버튼 Group
     - `myRowBox.elBoxBtn.find("myFirstBtn").addClass("btn-danger");`
-* **addButton(buttonObj) **: toolbar에 버튼을 추가 한다.
-*  
+* addButton(buttonObj) : toolbar에 버튼을 추가 한다.
+    - `myRowBox.addButton({name:"addBtn",btnCls:"btn-xs" ...});`
+    - button 템플릿 위젯 참조
+* changeTitle(title) : rowBox Header의 제목을 바꾼다.
+    - `myRowBox.changeTitle("new title");`
    
-
- `{elBoxBody : body Element `
-
-   `elBoxBtn  : toolbar에 생성된 버튼 Eles }`

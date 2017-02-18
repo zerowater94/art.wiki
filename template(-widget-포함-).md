@@ -2,6 +2,7 @@
 ***
 ### 기본 사용법
 * $a.t.템플릿명.render(element, parameter);
+* 예) $a.t.mainEditor.render($("#your-main-editor-el"),{title:......});
 * 템플릿명 ( 종류)
     * mainEditor : 데이터를 추가/수정 할수 있는 화면 ( 필요한 속성을 지정 하여 사용 할수 있음 )
 

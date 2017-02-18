@@ -44,6 +44,6 @@
 * relocationEl 
     * jquery drag 함수를 사용할 경우, 화면밖으로 나가는 요소에 대해서 화면 내로 들어오게 하기 위한 함수
 * addRow 
-    * <div class="row"><div class="col-md-*></div></div> 를 생성하여 리턴함
+    * row 클래스와 col-md-* 클래스를 이용한 로우 생성 위젯
 * areaBox
     * 색깔을 구분지어 특정 영역을 표시 하기 위한 영역 생성 위젯

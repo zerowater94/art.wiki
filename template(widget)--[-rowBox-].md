@@ -3,7 +3,7 @@
 > Header(Toolbar)와 Contents 영역인 Body로 구성
 
 ### [ 사용법 ] 
-var myRowBox = $a.t.rowBox.render(el, paramObject);
+* var myRowBox = $a.t.rowBox.render(el, paramObject);
 ### [ options ] - paramObject
 * boxClass : (String) rowBox의 Class( Metis template의 box class )
     * 기본값 : null

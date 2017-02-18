@@ -1,5 +1,7 @@
-화면에서 공통으로 사용되는 요소들에 대해서 템플릿을 제공 함으로써 해당 기능을 중복 개발 하지 않고, 집중화 내지는 통일성을 둚으로서 향후 변경 시에 유연하게 대처 할수 있도록 함.
-***
+
+
+>화면에서 공통으로 사용되는 요소들에 대해서 템플릿을 제공 함으로써 해당 기능을 중복 개발 하지 않고, 집중화 내지는 통일성을 둠으로서 향후 변경 시에 유연하게 대처 할수 있도록 함.
+
 ### [ 기본 사용법 ]
 * $a.t.템플릿명.render(element, parameter);
 * $a.t.mainEditor.render($("#your-main-editor-el"),{title:'Editor Name', ......});
@@ -24,11 +26,24 @@
 
 ## [ widget helper ]
 
-__dddddd__
-업무 페이지에서 빈번히 사용되는 Elements에 대해서 위젯 형태로 사용할수 있도록 함으로써 통일성과 용이성 확보
+>템플릿 또는 업무 페이지에서 빈번히 사용되는 위젯 템플릿
 
-***
-### 기본 사용법
+### [ 기본 사용법 ]
+> 템플릿과 사용법은 동일함
 * $a.t.위젯명.render(elements, parameter Object);
-    - 위젯명 : /fw/manager/widget/wg
 
+### [ 위젯 종류 ]
+* button 
+    * bootstrap button 위젯
+* makeForm
+    * editor,search등을 포함한 html form관련 생성 위젯
+* rowBox
+    * bootstrap rowbox 생성 위젯
+* dropDown 
+    * bootstrap dropDown 생성 위젯
+* relocationEl 
+    * jquery drag 함수를 사용할 경우, 화면밖으로 나가는 요소에 대해서 화면 내로 들어오게 하기 위한 함수
+* addRow 
+    * <div class="row"><div class="col-md-*></div></div> 를 생성하여 리턴함
+* areaBox
+    * 색깔을 구분지어 특정 영역을 표시 하기 위한 영역 생성 위젯

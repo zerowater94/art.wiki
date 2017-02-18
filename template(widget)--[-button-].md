@@ -20,4 +20,4 @@
 
 #### [ return ]
 * button element
-    * myBtn.addClass("btn-danger");
+    * `myBtn.addClass("btn-danger");`

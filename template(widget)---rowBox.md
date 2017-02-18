@@ -4,7 +4,22 @@
 
 ### [ 사용법 ] 
 var myRowBox = $a.t.rowBox.render(el, paramObject);
-### [ return }
+### [ options ] - paramObject
+* boxClass : (String) rowBox의 Class( Metis template의 box class )
+    * 기본값 : null
+    * inverse,success, primary, danger, warning...
+* title : (String) rowBox의 제목  
+     * 기본값 : null, 
+* hideTitle : (boolean) rowBox Header 숨김 여부
+     * 기본값 : false ( true 일 경우 hide header)
+* iconClass : (Stirng) 제목 앞에 아이콘을 통한 이미지를 생성시
+      * 기본값 : null,
+      * `<i class="fa fa-th-large"></i>`
+* buttons : (array) Header의 toolbar에 생성할 버튼 목록
+      * 기본값 : [],
+      * `[{ name : $a.getMsg("lbl.add"),id   : 'btn-comp-add',}]`
+
+### [ return ]
 * elBoxBody : Body Element
     - `myRowBox.elBoxBody.append("added Contents.");`
 * elBoxBtn : toolbar 의 생성된 버튼 Group

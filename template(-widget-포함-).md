@@ -37,7 +37,7 @@
     * bootstrap button 위젯
 * makeForm
     * editor,search등을 포함한 html form관련 생성 위젯
-* [rowBox](https://github.com/zerowater94/art/wiki/template(widget)---rowBox)
+* [rowBox](https://github.com/zerowater94/art/wiki/template(widget)--%5B-rowBox-%5D)
     * bootstrap rowbox 생성 위젯
 * dropDown 
     * bootstrap dropDown 생성 위젯

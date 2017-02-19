@@ -1,7 +1,9 @@
+## _var myBtn = $a.t.button.render(element, paramObject)_;
+
 > bootstrap button을 생성 하기 위한 위젯 템플릿
 
 ### [ 사용법 ]
-* var myBtn = $a.t.button.render(element, paramObject);
+* 
 
 ### [ Options ]
 * name : String, 버튼명

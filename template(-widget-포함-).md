@@ -7,7 +7,7 @@
 * $a.t.mainEditor.render($("#your-main-editor-el"),{title:'Editor Name', ......});
 
 ### [ Template ]
-* mainEditor
+* [mainEditor](https://github.com/zerowater94/art/wiki/template(widget)-%5BmainEditor%5D)
     * 오른쪽 또는 하단에 표시되어 사용할수 있는 추가/수정 화면 템플릿
 * [mainMembers](https://github.com/zerowater94/art/wiki/template(widget)-%5BmainMembers%5D) 
      * 오른쪽 하단에 표시되어 사용할수 있는 사용자 검색 및 선택을 할수 있는 템플릿

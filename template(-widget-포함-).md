@@ -9,7 +9,7 @@
 ### [ Template ]
 * mainEditor
     * 오른쪽 또는 하단에 표시되어 사용할수 있는 추가/수정 화면 템플릿
-* [mainMembers](https://github.com/zerowater94/art/wiki/Teamplate%5Bwidget%5D.mainMembers) 
+* [mainMembers](https://github.com/zerowater94/art/wiki/template(widget)-%5B-mainMembers-%5D) 
      * 오른쪽 하단에 표시되어 사용할수 있는 사용자 검색 및 선택을 할수 있는 템플릿
 * mainBar
     * Main화면의 상단 제목줄을 표시 하기 위한 템플릿
